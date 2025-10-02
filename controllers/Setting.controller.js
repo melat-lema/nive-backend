@@ -1,5 +1,5 @@
 // backend/controllers/Setting.controller.js
-const settingService = require('../services/Setting.service');
+const settingService = require('../services/setting.service');
 
 async function getUserProfile(req, res) {
     try {
